@@ -1,0 +1,40 @@
+{
+  "training_signature": "e748ed9beb0d52d52339fd82bd173f7f51bc883611fd5da4157da32c9e430a7e",
+  "stage": "development",
+  "training_end": "C",
+  "issue": "T",
+  "refit": false,
+  "seeds": [
+    101,
+    211,
+    307,
+    401,
+    503,
+    601,
+    701,
+    809,
+    907,
+    1009
+  ],
+  "panels": {
+    "Monthly": {
+      "n_series": 48000,
+      "horizon": 18,
+      "seasonality": 12,
+      "input_size": 36
+    },
+    "Quarterly": {
+      "n_series": 24000,
+      "horizon": 8,
+      "seasonality": 4,
+      "input_size": 16
+    }
+  },
+  "updates": 300000,
+  "models": 20,
+  "files": {
+    "__init__.py": "14cde7b528d0549c5242970812ab2824e998b3c1ab26417004ad128a04c71c78",
+    "__main__.py": "0a6fa8911dd36794f7198d2465477d425dfca411042535427af332832f02a0a6",
+    "avaliacao.py": "e5aa4a46ac7e39482f54585b625339ca295534a0d9c7c1ea9a64541fe5b5b6c6"
+  }
+}

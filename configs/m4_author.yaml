@@ -1,0 +1,46 @@
+schema_version: 1
+profile: m4_author_fixed
+source: https://github.com/ServiceNow/N-BEATS
+panels:
+  Monthly: {n_series: 48000, horizon: 18, seasonality: 12, input_size: 36}
+  Quarterly: {n_series: 24000, horizon: 8, seasonality: 4, input_size: 16}
+stages: [development, final_refit]
+seeds: [101, 211, 307, 401, 503, 601, 701, 809, 907, 1009]
+model:
+  model_type: interpretable
+  trend_blocks: 3
+  trend_layers: 4
+  trend_layer_size: 256
+  degree_of_polynomial: 2
+  seasonality_blocks: 3
+  seasonality_layers: 4
+  seasonality_layer_size: 2048
+  num_of_harmonics: 1
+  share_within_stack: true
+training:
+  loss: MASE
+  optimizer: Adam
+  learning_rate: 0.001
+  iterations: 15000
+  batch_size: 1024
+  history_size_in_horizons: 1.5
+  early_stopping: false
+  normalization: robust_window
+  dtype: float32
+evaluation:
+  validation_max_horizons: 3
+  origin_stride: 1
+  primary_aggregation: mean
+  secondary_aggregation: median
+  bootstrap_seed: 20261216
+  bootstrap_repetitions: 2000
+archive:
+  training_batch_predictions: true
+  full_fitted_grid: true
+  checkpoint_interval: 1000
+  keep_initial_weights: true
+  keep_all_weight_snapshots: true
+  keep_resume_state: true
+  record_internal_traces: [validation_rolling, official_test]
+  record_all_hidden_activations: false
+  require_reload_test: true
