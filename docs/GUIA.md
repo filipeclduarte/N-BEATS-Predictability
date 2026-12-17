@@ -30,7 +30,7 @@ Subtraia a média do observado. Na [primeira linha de Q1](../exemplos/Q1_teste.c
 
 ## 2. Execute os cinco primeiros notebooks
 
-Baixe o ZIP do repositório privado e extraia em uma pasta de trabalho. Também é possível usar Git. O ambiente de leitura requer Python 3.11. Os exemplos usam PowerShell com o utilitário uv instalado. Execute na pasta que contém leitura.txt.
+Baixe o ZIP pelo botão **Code → Download ZIP** do repositório público e extraia em uma pasta de trabalho. Também é possível usar Git. O ambiente de leitura requer Python 3.11. Os exemplos usam PowerShell com o utilitário uv instalado. Execute na pasta que contém leitura.txt.
 
 ~~~powershell
 uv venv --managed-python --python 3.11 .venv
@@ -88,6 +88,6 @@ Abra [06 · Modelo em CPU](../notebooks/06_modelo_cpu.ipynb). O notebook confere
 1. Identifique a pergunta, o painel, a coleção, o método e o horizonte.
 2. Anote o commit do repositório e o caminho dos arquivos consultados. Registre as exclusões e os valores ausentes.
 3. Separe resultados derivados dos arquivos originais. Se usar Git, abra uma branch e solicite revisão com um pull request.
-4. Se o GitHub ou o Drive negar acesso, informe ao responsável qual conta precisa de acesso. As permissões são independentes.
+4. A leitura do GitHub é pública. Para acessar os arquivos restritos do Drive, solicite acesso ao responsável pelo acervo.
 
 **Se algo falhar** — confira o kernel, o diretório e o nome do arquivo. Em caso de hash divergente, obtenha outra cópia do mesmo arquivo antes de continuar. Para abrir uma partição .zst, baixe também o .json com o mesmo nome.
